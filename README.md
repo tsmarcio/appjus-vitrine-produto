@@ -6,6 +6,21 @@ Sistema web de **organização de caixa, empréstimos e CRM para pessoa física*
 
 **Produto no ar:** https://mtsappjus.mtsappjus.workers.dev/ · **Portfólio do autor:** https://tsmarcio.github.io/powerbi-portfolio/
 
+## 🛠️ Ferramentas
+- Cloudflare Workers
+- Postgres com autenticação e isolamento de dados por usuário
+- Mercado Pago Checkout Pro
+- E-mail transacional
+- Captcha
+
+## 💻 Linguagens usadas
+- TypeScript
+- SQL
+- HTML
+- CSS
+
+Exemplo demonstrativo: [`exemplo/calculo-demonstrativo.ts`](exemplo/calculo-demonstrativo.ts) — não é o código original (privado).
+
 ## O problema
 
 Quem empresta de forma recorrente costuma controlar tudo em caderno, conversa de aplicativo, planilha improvisada ou memória. Isso quebra em pontos previsíveis: vencimento esquecido, juros calculados “de cabeça” com uma conta diferente a cada atraso, pagamento parcial sem registro do que falta, nenhuma visão do caixa no mês e no ano, e histórico perdido ao pausar ou fechar um contrato.
@@ -23,10 +38,6 @@ Clientes, contratos, vencimentos, recebimentos e relatórios num só lugar, com 
 - **Caixa e relatórios:** relatório mensal com os mesmos nomes e números do painel, quitação por mês e previsão consistente entre telas.
 - **Venda e liberação:** compra online com liberação automática após pagamento aprovado e liberação manual para boleto compensado.
 - **Ajuda dentro do produto:** manual e treinamento clicável com dados fictícios nos exemplos.
-
-## Tecnologias
-
-TypeScript · aplicação web moderna com carregamento sob demanda · Cloudflare Workers · Postgres com autenticação e isolamento de dados por usuário · Mercado Pago Checkout Pro · e-mail transacional · captcha e confirmação de e-mail · design responsivo para celular e computador.
 
 ## Arquitetura
 
