@@ -4,7 +4,7 @@
 
 Sistema web de **organização de caixa, empréstimos e CRM para pessoa física**, vendido online como produto digital. Feito para quem empresta dinheiro de forma recorrente para clientes conhecidos e precisa saber, sem planilha confusa e sem depender da memória: quem deve, quanto deve, quando vence, quanto de juros já entrou, o que está atrasado e quanto ainda está “na rua”.
 
-**Produto no ar:** https://mtsappjus.emiteapps.workers.dev/ · **Portfólio do autor:** https://tsmarcio.github.io/powerbi-portfolio/
+**Produto no ar:** https://mtsappjus.mtsappjus.workers.dev/ · **Portfólio do autor:** https://tsmarcio.github.io/powerbi-portfolio/
 
 ## O problema
 
