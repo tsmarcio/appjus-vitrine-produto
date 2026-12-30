@@ -50,6 +50,20 @@ Painel, CRM e relatórios
 
 *Painel do APPJUS em demonstração, com valores tratados para esta vitrine.*
 
+| Dashboard | Contratos |
+|---|---|
+| <img src="imagens/02-dashboard.svg" width="410" alt="Dashboard do APPJUS com indicadores de caixa"> | <img src="imagens/03-contratos.svg" width="410" alt="Lista de contratos do APPJUS"> |
+
+| Novo contrato | Próximos contatos |
+|---|---|
+| <img src="imagens/04-novo-contrato.svg" width="410" alt="Cadastro de novo contrato no APPJUS"> | <img src="imagens/05-proximos-contatos.svg" width="410" alt="Próximos contatos e vencimentos no APPJUS"> |
+
+| Relatório do mês | Calculadora |
+|---|---|
+| <img src="imagens/06-relatorio-do-mes.svg" width="410" alt="Relatório do mês do APPJUS"> | <img src="imagens/07-calculadora.svg" width="410" alt="Calculadora do APPJUS"> |
+
+*Telas de demonstração do manual do produto, com clientes e números fictícios de exemplo.*
+
 ## Resultados
 
 - Produto completo, do código à venda: regra financeira, CRM, pagamento, liberação, manual, treinamento e divulgação.
